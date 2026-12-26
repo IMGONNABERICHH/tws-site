@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-25T19:30:33.830Z",
-  "dateline": "December 25, 2026",
+  "generated_at": "2026-12-26T18:30:16.950Z",
+  "dateline": "December 26, 2026",
   "items": [
     {
-      "title": "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
-      "url": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
+      "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+      "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
       "source": "Deadline",
-      "published_at": "2026-12-25T13:00:00.000Z",
-      "corroboration": 3,
-      "summary": "Bridgerton fans have one more gift this Christmas Day. Netflix has set the release date for the show’s upcoming fifth season.",
+      "published_at": "2026-12-26T06:50:22.000Z",
+      "corroboration": 2,
+      "summary": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. In her first public statement following Clint Eastwood’s death on Dec.",
+      "summary_is_ours": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg/330px-Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg",
+        "width": 330,
+        "height": 403,
+        "subject": "Francesca Eastwood",
+        "author": "Massod123",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg"
+      }
+    },
+    {
+      "title": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
+      "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+      "source": "Deadline",
+      "published_at": "2026-12-26T16:16:27.000Z",
+      "corroboration": 2,
+      "summary": "It’s close to a record Christmas weekend at the box office with all movies, pulled by the Avengers: Doomsday sleigh, ringing up an estimated $280 million, which is the second best total of all time…",
       "summary_is_ours": false,
       "photo": null
     },
     {
-      "title": "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
-      "url": "https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
-      "source": "Deadline",
-      "published_at": "2026-12-25T06:14:40.000Z",
-      "corroboration": 3,
-      "summary": "In his first public comment following the death of Hollywood icon Clint Eastwood, his son, actor Scott Eastwood, posted a message on Instagram on Christmas Eve.",
-      "summary_is_ours": false,
-      "photo": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scott_Eastwood_2025.jpg/330px-Scott_Eastwood_2025.jpg",
-        "width": 330,
-        "height": 320,
-        "subject": "Scott Eastwood",
-        "author": "Web Summit",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Scott_Eastwood_2025.jpg"
-      }
-    },
-    {
-      "title": "Disney Parks Magical Christmas Day Parade 2026: Here’s Where to Watch Online for Free",
-      "url": "https://www.billboard.com/culture/product-recommendations/disney-parks-magical-christmas-day-parade-2026-watch-free-1236413003/",
-      "source": "Billboard",
-      "published_at": "2026-12-25T13:00:00.000Z",
+      "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+      "source": "Variety",
+      "published_at": "2026-12-25T18:37:40.000Z",
       "corroboration": 2,
-      "summary": "Celebrate the holidays with Disney on Friday, Dec. 25 — watch performances by Kelly Clarkson, aespa, Madison Beer, Alanis Morissette and others.",
+      "summary": "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters.",
       "summary_is_ours": false,
       "photo": null
     }
