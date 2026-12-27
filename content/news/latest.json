@@ -1,44 +1,60 @@
 {
-  "generated_at": "2026-12-26T18:30:16.950Z",
-  "dateline": "December 26, 2026",
+  "generated_at": "2026-12-27T18:37:39.416Z",
+  "dateline": "December 27, 2026",
   "items": [
     {
-      "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
-      "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
-      "source": "Deadline",
-      "published_at": "2026-12-26T06:50:22.000Z",
-      "corroboration": 2,
-      "summary": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. In her first public statement following Clint Eastwood’s death on Dec.",
+      "title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
+      "url": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
+      "source": "Rolling Stone",
+      "published_at": "2026-12-27T12:33:54.000Z",
+      "corroboration": 5,
+      "summary": "Sources with knowledge of the matter confirmed to Rolling Stone that the actress, who’s reportedly starring in Ocean's first feature film, is the “Taylor” heard on the track",
       "summary_is_ours": false,
       "photo": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg/330px-Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Ocean_2022_Blonded.jpg/330px-Frank_Ocean_2022_Blonded.jpg",
         "width": 330,
-        "height": 403,
-        "subject": "Francesca Eastwood",
-        "author": "Massod123",
+        "height": 412,
+        "subject": "Frank Ocean",
+        "author": "Andras Ladocsi",
         "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Francesca-eastwood-m.f.a.-screening-in-los-angeles-10-02-2017-8.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Frank_Ocean_2022_Blonded.jpg"
       }
     },
     {
-      "title": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
-      "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
-      "source": "Deadline",
-      "published_at": "2026-12-26T16:16:27.000Z",
-      "corroboration": 2,
-      "summary": "It’s close to a record Christmas weekend at the box office with all movies, pulled by the Avengers: Doomsday sleigh, ringing up an estimated $280 million, which is the second best total of all time…",
+      "title": "Doja Cat Drops Surprise Mixtape GIRLJUNK",
+      "url": "https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/",
+      "source": "Stereogum",
+      "published_at": "2026-12-26T19:43:26.000Z",
+      "corroboration": 5,
+      "summary": "",
       "summary_is_ours": false,
-      "photo": null
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Doja_Cat_x_Amazon1.1_%28cropped%29.jpg/330px-Doja_Cat_x_Amazon1.1_%28cropped%29.jpg",
+        "width": 330,
+        "height": 438,
+        "subject": "Doja Cat",
+        "author": "Nate the Director",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Doja_Cat_x_Amazon1.1_(cropped).jpg"
+      }
     },
     {
-      "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
-      "source": "Variety",
-      "published_at": "2026-12-25T18:37:40.000Z",
-      "corroboration": 2,
-      "summary": "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters.",
+      "title": "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
+      "url": "https://consequence.net/2026/12/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead/",
+      "source": "Consequence",
+      "published_at": "2026-12-27T02:18:14.000Z",
+      "corroboration": 3,
+      "summary": "The English drummer passed away following a brief illness. Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70 Alex Young",
       "summary_is_ours": false,
-      "photo": null
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Big_Audio_Dynamite_at_Lollapalooza_2011.jpg/330px-Big_Audio_Dynamite_at_Lollapalooza_2011.jpg",
+        "width": 330,
+        "height": 171,
+        "subject": "Big Audio Dynamite",
+        "author": "swimfinfan from Chicago",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Big_Audio_Dynamite_at_Lollapalooza_2011.jpg"
+      }
     }
   ]
 }
