@@ -1,59 +1,43 @@
 {
-  "generated_at": "2026-12-27T18:37:39.416Z",
-  "dateline": "December 27, 2026",
+  "generated_at": "2026-12-28T23:34:14.261Z",
+  "dateline": "December 28, 2026",
   "items": [
     {
-      "title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
-      "url": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
-      "source": "Rolling Stone",
-      "published_at": "2026-12-27T12:33:54.000Z",
-      "corroboration": 5,
-      "summary": "Sources with knowledge of the matter confirmed to Rolling Stone that the actress, who’s reportedly starring in Ocean's first feature film, is the “Taylor” heard on the track",
+      "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
+      "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
+      "source": "Variety",
+      "published_at": "2026-12-28T20:03:47.000Z",
+      "corroboration": 3,
+      "summary": "After receiving many positive reviews upon its debut, HBO’s new “Harry Potter and the Philosopher’s Stone” adaptation has scored another big win: The Christmas day premiere reached 46.8 million…",
       "summary_is_ours": false,
-      "photo": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Ocean_2022_Blonded.jpg/330px-Frank_Ocean_2022_Blonded.jpg",
-        "width": 330,
-        "height": 412,
-        "subject": "Frank Ocean",
-        "author": "Andras Ladocsi",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Frank_Ocean_2022_Blonded.jpg"
-      }
+      "photo": null
     },
     {
-      "title": "Doja Cat Drops Surprise Mixtape GIRLJUNK",
-      "url": "https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/",
+      "title": "Future Accused Of Rape And Domestic Violence In Ex-Girlfriend’s Lawsuit",
+      "url": "https://stereogum.com/2655046/future-accused-of-rape-and-domestic-violence-in-ex-girlfriends-lawsuit/news/",
       "source": "Stereogum",
-      "published_at": "2026-12-26T19:43:26.000Z",
-      "corroboration": 5,
+      "published_at": "2026-12-28T14:30:02.000Z",
+      "corroboration": 3,
       "summary": "",
       "summary_is_ours": false,
-      "photo": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Doja_Cat_x_Amazon1.1_%28cropped%29.jpg/330px-Doja_Cat_x_Amazon1.1_%28cropped%29.jpg",
-        "width": 330,
-        "height": 438,
-        "subject": "Doja Cat",
-        "author": "Nate the Director",
-        "licence": "CC BY-SA 3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Doja_Cat_x_Amazon1.1_(cropped).jpg"
-      }
+      "photo": null
     },
     {
-      "title": "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
-      "url": "https://consequence.net/2026/12/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead/",
+      "title": "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud",
+      "url": "https://consequence.net/2026/12/lana-del-rey-leaked-ethel-cain-diss-track-reignites-feud/",
       "source": "Consequence",
-      "published_at": "2026-12-27T02:18:14.000Z",
+      "published_at": "2026-12-28T14:23:07.000Z",
       "corroboration": 3,
-      "summary": "The English drummer passed away following a brief illness. Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70 Alex Young",
+      "summary": "Cain issued a fiery response to the leaked \"All About Ethel,\" disputing Del Rey's allegations and telling her to \"leave me and my etsy dress alone!!!!\" Lana Del Rey’s Leaked Ethel Cain Diss Track…",
       "summary_is_ours": false,
       "photo": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Big_Audio_Dynamite_at_Lollapalooza_2011.jpg/330px-Big_Audio_Dynamite_at_Lollapalooza_2011.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg/330px-LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg",
         "width": 330,
-        "height": 171,
-        "subject": "Big Audio Dynamite",
-        "author": "swimfinfan from Chicago",
-        "licence": "CC BY-SA 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Big_Audio_Dynamite_at_Lollapalooza_2011.jpg"
+        "height": 466,
+        "subject": "Lana Del Rey",
+        "author": "Raph_PH",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:LanaDRPrimavera310524_(32_of_147)_(53765476960)_(cropped).jpg"
       }
     }
   ]
