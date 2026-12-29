@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-28T23:34:14.261Z",
-  "dateline": "December 28, 2026",
+  "generated_at": "2026-12-29T20:59:26.427Z",
+  "dateline": "December 29, 2026",
   "items": [
     {
-      "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
-      "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
-      "source": "Variety",
-      "published_at": "2026-12-28T20:03:47.000Z",
-      "corroboration": 3,
-      "summary": "After receiving many positive reviews upon its debut, HBO’s new “Harry Potter and the Philosopher’s Stone” adaptation has scored another big win: The Christmas day premiere reached 46.8 million…",
-      "summary_is_ours": false,
-      "photo": null
-    },
-    {
-      "title": "Future Accused Of Rape And Domestic Violence In Ex-Girlfriend’s Lawsuit",
-      "url": "https://stereogum.com/2655046/future-accused-of-rape-and-domestic-violence-in-ex-girlfriends-lawsuit/news/",
-      "source": "Stereogum",
-      "published_at": "2026-12-28T14:30:02.000Z",
-      "corroboration": 3,
-      "summary": "",
-      "summary_is_ours": false,
-      "photo": null
-    },
-    {
-      "title": "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud",
-      "url": "https://consequence.net/2026/12/lana-del-rey-leaked-ethel-cain-diss-track-reignites-feud/",
+      "title": "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
+      "url": "https://consequence.net/2026/12/suki-ewers-mazzy-star-dead/",
       "source": "Consequence",
-      "published_at": "2026-12-28T14:23:07.000Z",
-      "corroboration": 3,
-      "summary": "Cain issued a fiery response to the leaked \"All About Ethel,\" disputing Del Rey's allegations and telling her to \"leave me and my etsy dress alone!!!!\" Lana Del Rey’s Leaked Ethel Cain Diss Track…",
+      "published_at": "2026-12-29T02:15:41.000Z",
+      "corroboration": 6,
+      "summary": "Ewers was a core member of Mazzy Star during both their initial run from 1988 to 1997 and their reunion era from 2011 to 2020 Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died Alex Young",
       "summary_is_ours": false,
       "photo": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg/330px-LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Mazzy_Star.jpg/330px-Mazzy_Star.jpg",
         "width": 330,
-        "height": 466,
-        "subject": "Lana Del Rey",
-        "author": "Raph_PH",
+        "height": 220,
+        "subject": "Mazzy Star",
+        "author": "Paul Hudson from United Kingdom",
         "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:LanaDRPrimavera310524_(32_of_147)_(53765476960)_(cropped).jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Mazzy_Star.jpg"
       }
+    },
+    {
+      "title": "Francesca Eastwood Shares Final Photo She Took Of Her Dad Clint Eastwood Before His Death; Kyle & Morgan Eastwood Tributes",
+      "url": "https://deadline.com/2026/12/francesca-eastwood-last-photo-clint-eastwood-kyle-eastwood-1237259602/",
+      "source": "Deadline",
+      "published_at": "2026-12-29T17:42:34.000Z",
+      "corroboration": 3,
+      "summary": "Francesca Eastwood has shared the “last photo” she took of her dad Clint Eastwood shortly before his death on December 22.",
+      "summary_is_ours": false,
+      "photo": null
+    },
+    {
+      "title": "SZA Drops ‘Low’ Video With Travis Scott: ‘Let’s See What Else We Got on the Hard Drive’",
+      "url": "https://www.rollingstone.com/music/music-news/sza-low-music-video-travis-scott-1235684671/",
+      "source": "Rolling Stone",
+      "published_at": "2026-12-29T17:59:53.000Z",
+      "corroboration": 2,
+      "summary": "The visual release comes more than four years after the release of SZA's second studio album SOS",
+      "summary_is_ours": false,
+      "photo": null
     }
   ]
 }
