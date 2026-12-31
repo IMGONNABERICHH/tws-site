@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-30T23:32:10.691Z",
-  "dateline": "December 30, 2026",
+  "generated_at": "2026-12-31T20:43:39.585Z",
+  "dateline": "December 31, 2026",
   "items": [
     {
-      "title": "Patti Smith: Year of Horses Coming to Theaters in February 2027",
-      "url": "https://consequence.net/2026/12/patti-smith-year-of-horses-documentary-film/",
+      "title": "Lana Del Rey to Release Two New Albums on April 16th",
+      "url": "https://consequence.net/2026/12/lana-del-rey-stove-youve-got-a-friend-new-albums-april-16/",
       "source": "Consequence",
-      "published_at": "2026-12-30T15:50:23.000Z",
-      "corroboration": 3,
-      "summary": "The film includes a full performance of the album captured at Los Angeles' Wiltern Theater in January 2026. Patti Smith: Year of Horses Coming to Theaters in February 2027 Alex Young",
+      "published_at": "2026-12-31T17:45:05.000Z",
+      "corroboration": 5,
+      "summary": "Stove and You've Got a Friend will mark Del Rey's first new albums in four years. Lana Del Rey to Release Two New Albums on April 16th Paolo Ragusa",
       "summary_is_ours": false,
       "photo": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Patti_Smith_at_the_81st_Venice_International_Film_Festival_in_2024.jpg/330px-Patti_Smith_at_the_81st_Venice_International_Film_Festival_in_2024.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg/330px-LanaDRPrimavera310524_%2832_of_147%29_%2853765476960%29_%28cropped%29.jpg",
         "width": 330,
-        "height": 440,
-        "subject": "Patti Smith",
-        "author": "Harald Krichel",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Patti_Smith_at_the_81st_Venice_International_Film_Festival_in_2024.jpg"
+        "height": 466,
+        "subject": "Lana Del Rey",
+        "author": "Raph_PH",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:LanaDRPrimavera310524_(32_of_147)_(53765476960)_(cropped).jpg"
       }
     },
     {
-      "title": "Watch Tinashe Make Popstar in New Mini-Documentary",
-      "url": "https://pitchfork.com/story/watch-tinashe-make-popstar-in-new-mini-documentary/",
-      "source": "Pitchfork",
-      "published_at": "2026-12-30T21:27:25.000Z",
-      "corroboration": 2,
-      "summary": "“The longer you’re in the game, the more the pressure builds to compete with what you’ve done, to beat your old shit, to do something new”",
-      "summary_is_ours": false,
-      "photo": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Tinashe_at_Coachella_2024_-_04_%28cropped%29.jpg/330px-Tinashe_at_Coachella_2024_-_04_%28cropped%29.jpg",
-        "width": 330,
-        "height": 411,
-        "subject": "Tinashe",
-        "author": "JD Sports",
-        "licence": "CC BY 3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Tinashe_at_Coachella_2024_-_04_(cropped).jpg"
-      }
-    },
-    {
-      "title": "Record-Breaking NFL Christmas Day Game Caps Off Big Month For Netflix",
-      "url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298/",
-      "source": "Deadline",
-      "published_at": "2026-12-30T22:40:00.000Z",
-      "corroboration": 2,
-      "summary": "On Christmas Day, Josh Allen, quarterback of the Buffalo Bills, threw a 46-yard “bomb touchdown” to DJ Moore with just over a minute to go as the AFC East leaders got revenge on the Denver Broncos,…",
+      "title": "Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video",
+      "url": "https://www.rollingstone.com/music/music-news/adela-beyonce-nasty-dirty-gross-video-1235684617/",
+      "source": "Rolling Stone",
+      "published_at": "2026-12-31T17:01:47.000Z",
+      "corroboration": 4,
+      "summary": "\"Thank you for a crazy fucking year,\" the breakout pop star tells her fans",
       "summary_is_ours": false,
       "photo": null
+    },
+    {
+      "title": "Nirvana’s Krist Novoselic Knocks Socialism: “It’s A Hipster Thing”",
+      "url": "https://stereogum.com/2681289/nirvanas-krist-novoselic-knocks-socialism-its-a-hipster-thing/news/",
+      "source": "Stereogum",
+      "published_at": "2026-12-31T15:35:13.000Z",
+      "corroboration": 3,
+      "summary": "",
+      "summary_is_ours": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Krist_Novoselic%27s_Bona_Fide_Band_2024-07-23_-_13.jpg/330px-Krist_Novoselic%27s_Bona_Fide_Band_2024-07-23_-_13.jpg",
+        "width": 330,
+        "height": 438,
+        "subject": "Krist Novoselic",
+        "author": "Joe Mabel",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Krist_Novoselic's_Bona_Fide_Band_2024-07-23_-_13.jpg"
+      }
     }
   ]
 }
