@@ -1,0 +1,52 @@
+{
+  "generated_at": "2027-01-01T21:03:47.768Z",
+  "dateline": "January 1, 2027",
+  "items": [
+    {
+      "title": "Los Lobos Co-Founder Louis Pérez Dies at 73",
+      "url": "https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/",
+      "source": "Variety",
+      "published_at": "2027-01-01T00:45:33.000Z",
+      "corroboration": 7,
+      "summary": "Louie Pérez, the songwriter, guitarist, acoustic multi-instrumentalist and original drummer who led the East Los Angeles band Los Lobos to international prominence over the course of 53 years, died…",
+      "summary_is_ours": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Los_Lobos_at_the_White_House.jpg/330px-Los_Lobos_at_the_White_House.jpg",
+        "width": 330,
+        "height": 213,
+        "subject": "Los Lobos",
+        "author": "The Official White House Photostream",
+        "licence": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Los_Lobos_at_the_White_House.jpg"
+      }
+    },
+    {
+      "title": "Alicia Keys Set to Host 2027 Grammys",
+      "url": "https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/",
+      "source": "Billboard",
+      "published_at": "2027-01-01T05:20:00.000Z",
+      "corroboration": 5,
+      "summary": "Keys will become the first woman to host Music’s Biggest Night three times.",
+      "summary_is_ours": false,
+      "photo": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Alicia_Keys_%282025%29.jpg/330px-Alicia_Keys_%282025%29.jpg",
+        "width": 330,
+        "height": 440,
+        "subject": "Alicia Keys",
+        "author": "PhilipRomanoPhoto",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Alicia_Keys_(2025).jpg"
+      }
+    },
+    {
+      "title": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+      "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/",
+      "source": "Variety",
+      "published_at": "2027-01-01T18:53:21.000Z",
+      "corroboration": 3,
+      "summary": "The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game will now take place on Saturday, Jan.",
+      "summary_is_ours": false,
+      "photo": null
+    }
+  ]
+}
